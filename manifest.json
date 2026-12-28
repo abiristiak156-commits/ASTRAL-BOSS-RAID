@@ -1,0 +1,9 @@
+{
+  "name": "Astral Boss Raid Shooter",
+  "short_name": "AstralRaid",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#03040b",
+  "theme_color": "#8b5cf6"
+}
